@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- 卡片主体: White, 微缩版 3:4 比例 (36x48), 居中 -->
+    <!-- Center: 54, 54. Half size: 18, 24. -->
+    <!-- Top-Left: 36, 30. Bottom-Right: 72, 78. -->
+    <!-- Radius: 4. Start: (40, 30) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,30 h28 q4,0 4,4 v40 q0,4 -4,4 h-28 q-4,0 -4,-4 v-40 q0,-4 4,-4 z"/>
+        
+    <!-- 标题栏: Deep Blue -->
+    <!-- Padding 4 inside. x=40, y=38. Width=28. Height=4. -->
+    <path
+        android:fillColor="#2D5C88"
+        android:pathData="M40,38 h28 v4 h-28 z"/>
+        
+    <!-- 内容线条 1: Deep Blue -->
+    <!-- y=46. Height 2. -->
+    <path
+        android:fillColor="#2D5C88"
+        android:pathData="M40,46 h28 v2 h-28 z"/>
+
+    <!-- 内容线条 2: Deep Blue -->
+    <!-- y=52. Width=18. -->
+    <path
+        android:fillColor="#2D5C88"
+        android:pathData="M40,52 h18 v2 h-18 z"/>
+        
+    <!-- 金色点缀 (AccentSecondary #C8A366) -->
+    <!-- Top-Right: 72, 30. Offset 4 -> 68, 34. Radius 2. -->
+    <path
+        android:fillColor="#C8A366"
+        android:pathData="M68,34 c0,1.1 -0.9,2 -2,2 s-2,-0.9 -2,-2 s0.9,-2 2,-2 s2,0.9 2,2 z"/>
+
+</vector>
